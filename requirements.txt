@@ -1,0 +1,7 @@
+# amtrak-watcher dependencies
+# Install with:  pip install -r requirements.txt
+# Then run:      playwright install chromium
+
+APScheduler==3.10.4
+playwright==1.44.0
+requests>=2.31.0
