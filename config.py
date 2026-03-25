@@ -39,19 +39,19 @@ ALERT_BACKOFF_SECONDS = 900    # 15 minutes
 #      https://api.telegram.org/bot<TOKEN>/getUpdates
 #      and copy the "id" value from the "chat" object — that is your chat ID
 # ---------------------------------------------------------------------------
-TELEGRAM_BOT_TOKEN = "8646397228:AAFK2T4XHdwbfP0WVIWGKhrkF4GOXs27PiQ"
-TELEGRAM_CHAT_ID   = "8784866075"
+TELEGRAM_BOT_TOKEN = "
+TELEGRAM_CHAT_ID   = "
 
 # ---------------------------------------------------------------------------
 # SMTP  (email alerts)
 #   For Gmail: enable "App Passwords" in your Google account and use that
 #   16-char password here.  host="smtp.gmail.com", port=587
 # ---------------------------------------------------------------------------
-SMTP_HOST      = "smtp.gmail.com"
-SMTP_PORT      = 587
-SMTP_SENDER    = "kieranbarr7@gmail.com"
-SMTP_RECIPIENT = "kieranbarr7@gmail.com"
-SMTP_PASSWORD  = ""
+SMTP_HOST      = "xxx"
+SMTP_PORT      = xxx"
+SMTP_SENDER    = "xxx"
+SMTP_RECIPIENT = "xxx"
+SMTP_PASSWORD  = ""xxx"
 
 # ---------------------------------------------------------------------------
 # SQLite database path
